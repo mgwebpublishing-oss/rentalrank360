@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RentalRank 360 — Get your rental business booked solid from Google</title>
+<meta name="description" content="One platform, every tool to grow a party & event rental business — SEO, ads, reviews, web, and AI automation. Built by operators who ran a $1.5M-a-season shop.">
+<meta name="theme-color" content="#0A1220">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="RentalRank 360 — Get your rental business booked solid from Google">
+<meta property="og:description" content="One platform, every tool to grow a party, event & dumpster rental business. Built by operators, not marketers.">
+<meta property="og:url" content="https://rentalrank360.com/">
+<meta property="og:image" content="/assets/wheel-360.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "RentalRank 360",
+  "url": "https://rentalrank360.com",
+  "description": "Digital-marketing growth platform for party, event and dumpster rental businesses.",
+  "email": "hello@rentalrank360.com",
+  "slogan": "One platform. Every tool. Total growth."
+}
+</script>
+
+<style>
+:root{
+  --ink:#0A1220;
+  --ink-2:#0F1B30;
+  --electric:#2589FF;
+  --electric-dk:#1A6FD6;
+  --white:#FFFFFF;
+  --cream:#F7F9FC;
+  --muted:#5A6B82;
+  --line:#E2E8F1;
+  --line-dk:rgba(255,255,255,.12);
+
+  --green:#34C759; --gold:#FFC02E; --orange:#FF7A29;
+  --purple:#8B5CF6; --pink:#EC4899; --teal:#14B8A6; --red:#EF4444;
+
+  --maxw:1180px;
+  --radius:20px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+h1,h2,h3,.display{
+  font-family:"Kanit","Saira",system-ui,sans-serif;
+  font-weight:800;
+  letter-spacing:-0.02em;
+  line-height:1.05;
+  text-wrap:balance;
+}
+
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:24px}
+.section{padding-block:88px}
+.eyebrow{
+  font-family:"Kanit",sans-serif;font-style:italic;font-weight:700;
+  text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;
+  color:var(--electric);
+}
+.dark .eyebrow{color:var(--electric)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:60ch}
+.dark .lead{color:#AEBED4}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  font-weight:700;font-size:1rem;
+  padding:.85em 1.6em;border-radius:999px;
+  border:2px solid transparent;cursor:pointer;
+  transition:transform .12s ease, background .15s ease, box-shadow .15s ease;
+  white-space:nowrap;
+}
+.btn-primary{
+  background:var(--electric);color:#fff;
+  box-shadow:0 8px 22px rgba(37,137,255,.35);
+}
+.btn-primary:hover{background:var(--electric-dk);transform:translateY(-2px)}
+.btn-ghost{
+  background:transparent;color:var(--ink);border-color:var(--line);
+}
+.dark .btn-ghost{color:#fff;border-color:var(--line-dk)}
+.btn-ghost:hover{border-color:var(--electric);color:var(--electric)}
+.dark .btn-ghost:hover{color:#fff;border-color:var(--electric);background:rgba(37,137,255,.12)}
+.btn-white{background:#fff;color:var(--ink);box-shadow:0 8px 22px rgba(10,18,32,.18)}
+.btn-white:hover{transform:translateY(-2px)}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,249,252,.82);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:.1em;font-family:"Kanit",sans-serif;font-style:italic;font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
+.brand .b1{color:var(--ink)}
+.brand .b2{color:var(--electric)}
+.brand .badge{
+  font-style:normal;font-weight:800;font-size:.72rem;
+  background:var(--electric);color:#fff;
+  padding:.15em .5em;border-radius:8px;margin-left:.35em;
+  transform:translateY(-1px);letter-spacing:.02em;
+}
+.navlinks{display:flex;align-items:center;gap:32px}
+.navlinks a{font-weight:600;font-size:.96rem;color:#33435C;position:relative;padding-block:4px}
+.navlinks a.active{color:var(--ink)}
+.navlinks a.active::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--electric);border-radius:2px}
+.navlinks a:hover{color:var(--electric)}
+.nav-cta{display:flex;align-items:center;gap:16px}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.menu-btn span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px}
+
+/* ---------- hero ---------- */
+.hero{padding-block:72px 96px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(60% 60% at 78% 30%, rgba(37,137,255,.10), transparent 70%),
+    radial-gradient(50% 50% at 8% 90%, rgba(37,137,255,.07), transparent 70%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,4.6vw,4rem);margin:.5em 0 .55em}
+.hero h1 .hl{color:var(--electric);font-style:italic}
+.hero .sub{font-size:1.18rem;color:#33435C;max-width:36ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-note{margin-top:22px;font-size:.9rem;color:var(--muted);font-weight:500;display:flex;align-items:center;gap:.5em}
+.hero-note b{color:var(--electric)}
+
+.hero-art{position:relative;border-radius:24px;overflow:hidden;border:5px solid #fff;box-shadow:0 24px 60px rgba(10,18,32,.28);aspect-ratio:1/1}
+.hero-art .bg-layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero-art .char-layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform-origin:center 88%;animation:jump 1.25s cubic-bezier(.4,0,.5,1) infinite}
+@keyframes jump{
+  0%   { transform:translateY(0)    scaleY(1)    scaleX(1);   }
+  10%  { transform:translateY(0)    scaleY(.90)  scaleX(1.07);}
+  40%  { transform:translateY(-15%) scaleY(1.06) scaleX(.96); }
+  52%  { transform:translateY(-17%) scaleY(1.04) scaleX(.97); }
+  88%  { transform:translateY(0)    scaleY(.90)  scaleX(1.07);}
+  100% { transform:translateY(0)    scaleY(1)    scaleX(1);   }
+}
+@media (prefers-reduced-motion: reduce){ .hero-art .char-layer{ animation:none; } }
+
+/* ---------- dark sections ---------- */
+.dark{background:var(--ink);color:#EAF1FB}
+.dark h2{color:#fff}
+
+/* credibility bar */
+.cred{background:var(--ink-2);border-block:1px solid var(--line-dk)}
+.cred .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:38px}
+.stat{text-align:center}
+.stat .num{font-family:"Kanit",sans-serif;font-style:italic;font-weight:800;font-size:2.4rem;color:#fff;letter-spacing:-.02em;line-height:1}
+.stat .num .accent{color:var(--electric)}
+.stat .lbl{font-size:.9rem;color:#9FB2CC;margin-top:8px}
+.stat + .stat{border-left:1px solid var(--line-dk)}
+
+/* section headers */
+.sec-head{max-width:62ch}
+.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin:.35em 0 .5em}
+
+/* 360 system */
+.system .wheel-wrap{display:flex;justify-content:center;margin:48px auto 12px;max-width:640px}
+.system .wheel-wrap img{border-radius:24px;box-shadow:0 30px 70px rgba(0,0,0,.5);border:1px solid var(--line-dk)}
+.benefits{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:44px}
+.benefit{background:var(--ink-2);border:1px solid var(--line-dk);border-radius:16px;padding:22px 16px;text-align:center}
+.benefit .ico{font-size:1.7rem;display:block;margin-bottom:10px}
+.benefit .t{font-family:"Kanit",sans-serif;font-weight:700;color:#fff;font-size:1.02rem}
+.benefit .s{font-size:.82rem;color:#9FB2CC;margin-top:6px}
+.system .closer{text-align:center;margin-top:40px;font-family:"Kanit",sans-serif;font-style:italic;font-weight:800;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--electric);letter-spacing:-.02em}
+
+/* problem */
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.pcard{background:var(--ink-2);border:1px solid var(--line-dk);border-radius:var(--radius);padding:30px}
+.pcard .ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:rgba(239,68,68,.15);margin-bottom:16px}
+.pcard h3{color:#fff;font-size:1.2rem;margin-bottom:8px}
+.pcard p{color:#AEBED4;font-size:.96rem}
+
+/* what we do */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.scard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.scard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,18,32,.10);border-color:transparent}
+.scard .ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;color:#fff;margin-bottom:18px}
+.scard h3{font-size:1.18rem;margin-bottom:8px}
+.scard p{color:var(--muted);font-size:.95rem}
+.center-cta{text-align:center;margin-top:44px}
+
+/* proof */
+.proof{background:linear-gradient(180deg,#EEF4FD,#F7F9FC)}
+.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.browser{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(10,18,32,.08);position:relative}
+.browser .bar{background:#0F1B30;display:flex;align-items:center;gap:14px;padding:11px 14px}
+.browser .dots{display:flex;gap:6px}
+.browser .dots i{width:11px;height:11px;border-radius:50%;display:block}
+.browser .dots i:nth-child(1){background:#FF5F57}
+.browser .dots i:nth-child(2){background:#FEBC2E}
+.browser .dots i:nth-child(3){background:#28C840}
+.browser .url{flex:1;background:#1E2E48;color:#9FB2CC;font-size:.78rem;padding:5px 12px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.browser .shot{width:100%;display:block;background:#fff}
+.browser .cap{padding:14px 16px;font-weight:600;font-size:.92rem;color:#33435C}
+.browser .flag{position:absolute;top:52px;right:12px;font-family:"Kanit",sans-serif;font-weight:800;font-style:italic;font-size:.74rem;color:#fff;padding:.35em .7em;border-radius:999px;letter-spacing:.02em;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.flag.green{background:var(--green)}
+.flag.purple{background:var(--purple)}
+.proof-note{text-align:center;color:var(--muted);margin-top:30px;font-size:.98rem}
+
+/* who we serve */
+.serve-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;margin-top:40px}
+.serve-card{border-radius:var(--radius);padding:36px;color:#fff;position:relative;overflow:hidden}
+.serve-card.party{background:linear-gradient(135deg,var(--ink),#13294a)}
+.serve-card.dumpster{background:linear-gradient(135deg,var(--electric),var(--electric-dk))}
+.serve-card .kicker{font-family:"Kanit",sans-serif;font-style:italic;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.78rem;opacity:.85}
+.serve-card h3{font-size:1.6rem;margin:.3em 0 .5em}
+.serve-card p{opacity:.9;font-size:.98rem;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.4em .85em;font-size:.82rem;font-weight:500}
+
+/* final cta */
+.final{background:linear-gradient(120deg,var(--electric),var(--electric-dk));color:#fff;text-align:center}
+.final h2{color:#fff;font-size:clamp(2rem,4vw,3rem);margin-bottom:26px}
+.final .btn-white{font-size:1.1rem}
+
+/* footer */
+footer{background:var(--ink);color:#9FB2CC;padding-block:56px 30px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
+.foot-brand .brand{color:#fff;margin-bottom:14px}
+.foot-brand .brand .b1{color:#fff}
+.foot-brand p{max-width:34ch;font-size:.95rem}
+.foot-col h4{font-family:"Kanit",sans-serif;color:#fff;font-size:.95rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:16px}
+.foot-col a{display:block;padding:6px 0;font-size:.95rem}
+.foot-col a:hover{color:var(--electric)}
+.foot-bottom{border-top:1px solid var(--line-dk);margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.86rem}
+.foot-bottom .tagline{color:var(--electric);font-family:"Kanit",sans-serif;font-style:italic;font-weight:700}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-art{max-width:460px;margin-inline:auto}
+  .benefits{grid-template-columns:repeat(3,1fr)}
+  .cred .wrap{grid-template-columns:repeat(2,1fr);gap:0}
+  .stat{padding:18px 8px}
+  .stat + .stat{border-left:0}
+  .stat:nth-child(3),.stat:nth-child(4){border-top:1px solid var(--line-dk)}
+  .stat:nth-child(even){border-left:1px solid var(--line-dk)}
+  .svc-grid,.cards-3,.proof-grid{grid-template-columns:1fr 1fr}
+  .serve-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  .section{padding-block:64px}
+  .navlinks{display:none}
+  .menu-btn{display:block}
+  .nav-cta .btn{display:none}
+  .svc-grid,.cards-3,.proof-grid,.benefits{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav wrap">
+    <a class="brand" href="/" aria-label="RentalRank 360 home">
+      <span class="b1">Rental</span><span class="b2">Rank</span><span class="badge">360°</span>
+    </a>
+    <div class="navlinks">
+      <a href="/" class="active">Home</a>
+      <a href="/services">Services</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="/contact">Free audit</a>
+      <button class="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Built by operators, not marketers</span>
+      <h1>Get your rental business <span class="hl">booked solid</span> from Google.</h1>
+      <p class="sub">One platform, every tool to grow a party &amp; event rental business — SEO, ads, reviews, web, and AI automation. Built by operators who did it for their own $1.5M-a-season shop.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="/contact">Get my free audit</a>
+        <a class="btn btn-ghost" href="/services">See what we do</a>
+      </div>
+      <p class="hero-note"><b>✦</b> Complete growth. Every angle. Powered by AI.</p>
+    </div>
+    <div class="hero-art">
+      <img class="bg-layer" src="/assets/mascot-bg.jpg" alt="" loading="eager">
+      <img class="char-layer" src="/assets/mascot-character.png" alt="RentalRank 360 mascot bouncing in a bounce house">
+    </div>
+  </div>
+</section>
+
+<!-- CREDIBILITY BAR -->
+<section class="cred dark">
+  <div class="wrap">
+    <div class="stat"><div class="num">40<span class="accent">yrs</span></div><div class="lbl">Combined in the rental business</div></div>
+    <div class="stat"><div class="num"><span class="accent">$</span>1.5M</div><div class="lbl">Gross sales in a single season</div></div>
+    <div class="stat"><div class="num"><span class="accent">#1</span></div><div class="lbl">Rankings &amp; 3-pack — our own shop</div></div>
+    <div class="stat"><div class="num">AI<span class="accent">✦</span></div><div class="lbl">Winning Google AI results</div></div>
+  </div>
+</section>
+
+<!-- 360 SYSTEM -->
+<section class="section system dark">
+  <div class="wrap">
+    <div class="sec-head" style="max-width:none;text-align:center;margin-inline:auto">
+      <span class="eyebrow">The RentalRank 360 System</span>
+      <h2>Complete growth. Every angle.</h2>
+      <p class="lead" style="margin-inline:auto">Twelve services, one team, one platform — everything a rental business needs to get found, get booked, and grow. No juggling five vendors who don't talk to each other.</p>
+    </div>
+    <div class="wheel-wrap">
+      <img src="/assets/wheel-360.jpg" alt="The RentalRank 360 wheel — twelve services around the RentalRank 360 logo" loading="lazy">
+    </div>
+    <div class="benefits">
+      <div class="benefit"><span class="ico">🎯</span><span class="t">More Visibility</span><div class="s">Be found everywhere</div></div>
+      <div class="benefit"><span class="ico">📞</span><span class="t">More Leads</span><div class="s">Attract the right customers</div></div>
+      <div class="benefit"><span class="ico">📅</span><span class="t">More Bookings</span><div class="s">Fill your schedule</div></div>
+      <div class="benefit"><span class="ico">📈</span><span class="t">More Revenue</span><div class="s">Grow year after year</div></div>
+      <div class="benefit"><span class="ico">⏱️</span><span class="t">Save Time</span><div class="s">Automate &amp; streamline</div></div>
+      <div class="benefit"><span class="ico">🧠</span><span class="t">Smarter Business</span><div class="s">Data &amp; AI that drive results</div></div>
+    </div>
+    <p class="closer">One platform. Every tool. Total growth.</p>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section dark" style="background:var(--ink-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The problem</span>
+      <h2>Your customers are searching. They just aren't finding you.</h2>
+    </div>
+    <div class="cards-3">
+      <div class="pcard">
+        <div class="ico">🗺️</div>
+        <h3>Buried in the map</h3>
+        <p>Your competitors own the local 3-pack while you're stuck on page two. If you're not in the map, you're invisible to ready-to-book customers.</p>
+      </div>
+      <div class="pcard">
+        <div class="ico">🐌</div>
+        <h3>A website that doesn't rank</h3>
+        <p>A pretty site nobody finds is a very expensive business card. Without SEO and the right pages, Google never sends you the traffic.</p>
+      </div>
+      <div class="pcard">
+        <div class="ico">🤖</div>
+        <h3>Losing the AI answer</h3>
+        <p>Google's AI Overviews now answer first. If it isn't naming your business, your competitor is getting the booking before you're even seen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What we do</span>
+      <h2>Everything it takes to get found &amp; booked.</h2>
+      <p class="lead">A taste of the 12-part RentalRank 360 system — one team for your whole business.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="scard"><div class="ico" style="background:var(--electric)">📍</div><h3>Local SEO</h3><p>Rank in the map pack and own your service area for every rental search.</p></div>
+      <div class="scard"><div class="ico" style="background:var(--purple)">💻</div><h3>Website Design</h3><p>Fast, modern, mobile sites built to convert lookers into bookings.</p></div>
+      <div class="scard"><div class="ico" style="background:var(--green)">🏪</div><h3>Google Business Profile</h3><p>Optimized and managed so you show up first with more calls.</p></div>
+      <div class="scard"><div class="ico" style="background:var(--teal)">🤖</div><h3>AI Search Optimization</h3><p>Get named in Google's AI answers before your competitors are.</p></div>
+      <div class="scard"><div class="ico" style="background:var(--gold)">🏙️</div><h3>City &amp; Inventory Pages</h3><p>A page for every town and every product — ranking for it all.</p></div>
+      <div class="scard"><div class="ico" style="background:var(--orange)">🎯</div><h3>Google Ads</h3><p>Targeted campaigns that put you on top the day you launch.</p></div>
+    </div>
+    <div class="center-cta"><a class="btn btn-primary" href="/services">See all 12 services</a></div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="section proof">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin-inline:auto">
+      <span class="eyebrow">Receipts</span>
+      <h2>We don't promise rankings. We show them.</h2>
+    </div>
+    <div class="proof-grid">
+      <div class="browser">
+        <div class="bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">google.com › bounce house rentals hartford ct</div></div>
+        <span class="flag green">★ #1 LOCAL</span>
+        <img class="shot" src="/assets/proof-3pack.jpg" alt="Google local 3-pack showing our rental business ranked #1" loading="lazy">
+        <div class="cap">Top of the map pack</div>
+      </div>
+      <div class="browser">
+        <div class="bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">google.com › waterslide hartford ct</div></div>
+        <span class="flag green">★ #1 ORGANIC</span>
+        <img class="shot" src="/assets/proof-organic.jpg" alt="Google organic results showing our rental business at position one" loading="lazy">
+        <div class="cap">Page-one, position one</div>
+      </div>
+      <div class="browser">
+        <div class="bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">google.com › tent rentals southampton ma</div></div>
+        <span class="flag purple">✦ AI OVERVIEW</span>
+        <img class="shot" src="/assets/proof-ai.jpg" alt="Google AI Overview naming our rental business" loading="lazy">
+        <div class="cap">Winning the AI answer</div>
+      </div>
+    </div>
+    <p class="proof-note">Real Google results for our own rental operation — the exact system we'll build for you.</p>
+  </div>
+</section>
+
+<!-- WHO WE SERVE -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Who we serve</span>
+      <h2>Rental businesses are our whole world.</h2>
+    </div>
+    <div class="serve-grid">
+      <div class="serve-card party">
+        <span class="kicker">Primary focus</span>
+        <h3>Party &amp; Event Rentals</h3>
+        <p>Bounce houses, waterslides, tents, tables and chairs, concessions — the whole event catalog. We know your season, your margins, and your customers.</p>
+        <div class="tags">
+          <span class="tag">Bounce houses</span><span class="tag">Waterslides</span><span class="tag">Tents</span>
+          <span class="tag">Tables &amp; chairs</span><span class="tag">Concessions</span><span class="tag">Event rentals</span>
+        </div>
+      </div>
+      <div class="serve-card dumpster">
+        <span class="kicker">Also serving</span>
+        <h3>Dumpster Rentals</h3>
+        <p>Same local-domination playbook, tuned for roll-off and haul-away demand in your area.</p>
+        <div class="tags">
+          <span class="tag">Roll-off</span><span class="tag">Residential</span><span class="tag">Construction</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section final">
+  <div class="wrap">
+    <h2>Ready to own the top of the map?</h2>
+    <a class="btn btn-white" href="/contact">Get my free audit</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand"><span class="b1">Rental</span><span class="b2">Rank</span><span class="badge">360°</span></div>
+        <p>One platform, every tool for party, event &amp; dumpster rental growth. Built by operators.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+      </div>
+      <div class="foot-col">
+        <h4>Get started</h4>
+        <a href="/pricing">Pricing</a>
+        <a href="/contact">Free audit</a>
+        <a href="/contact">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 RentalRank 360 · rentalrank360.com</span>
+      <span class="tagline">One platform. Every tool. Total growth.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
